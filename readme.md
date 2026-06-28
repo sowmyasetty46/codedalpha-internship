@@ -1,59 +1,107 @@
-# 📈 Portfolio Tracker – Flask Web Application
+# 🤖 SmartBot Pro – Flask Chatbot Web Application
 
-A responsive and interactive Stock Portfolio Tracker Web App built using Flask (Python), HTML5, and CSS3.  
-This project helps users calculate their total investment value based on stock symbols and quantities.
+A modern and interactive Chatbot Web Application built using Flask (Python), HTML5, CSS3, and JavaScript. This project enables users to communicate with a chatbot that responds to common queries such as greetings, date, time, jokes, and more through an attractive chat interface.
 
 ---
 
 ## 🌟 Overview
 
-The Portfolio Tracker allows users to input multiple stock holdings and instantly calculates:
+SmartBot Pro is a simple chatbot that demonstrates how a Flask backend communicates with a responsive frontend. User messages are processed by Python, and appropriate responses are displayed instantly without refreshing the webpage.
 
-- Individual stock investment value
-- Total portfolio value
-- Clean tabular breakdown of holdings
-
-This project demonstrates backend form handling using Flask and dynamic rendering using Jinja templates.
+The project showcases backend routing, frontend interaction, and a modern user interface using Glassmorphism design.
 
 ---
 
 ## 🚀 Features
 
-✔ Add multiple stock entries  
-✔ Real-time investment calculation  
-✔ Displays stock-wise breakdown  
-✔ Total portfolio valuation  
-✔ Glassmorphism UI design  
-✔ Fully responsive layout  
-✔ Background image integration  
+✔ Interactive chatbot conversation
+✔ Greeting and farewell responses
+✔ Displays current date and time
+✔ Random joke generator
+✔ Help command for available options
+✔ Typing indicator animation
+✔ Instant responses without page refresh
+✔ Glassmorphism UI design
+✔ Responsive chat interface
+✔ Beautiful full-screen background image
 
 ---
 
 ## 🧠 How It Works
 
-1. User enters:
-   - Stock symbol (e.g., AAPL)
-   - Quantity of shares
-2. Flask backend processes the form data
-3. Each stock is matched with predefined prices
-4. Investment is calculated:
-
-\[
-Investment = Stock Price \times Quantity
-\]
-
-5. Total value is summed and displayed in result page
+1. The user types a message in the chat input box.
+2. JavaScript sends the message to the Flask backend using the Fetch API.
+3. Flask receives the message through the /get route.
+4. The bot_reply() function checks the user's input.
+5. Based on the entered keywords, the chatbot generates an appropriate response.
+6. The response is returned to the frontend in JSON format.
+7. JavaScript displays the chatbot's reply in the chat window along with a typing animation.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- 🐍 Python 3
-- ⚡ Flask
-- 🎨 HTML5
-- 🎨 CSS3
-- 🧠 Jinja2 Templates
+* 🐍 Python 3
+* ⚡ Flask
+* 🌐 HTML5
+* 🎨 CSS3
+* 💻 JavaScript
+* 📦 JSON
+* 🔄 Fetch API
 
 ---
 
 ## 📂 Project Structure
+
+SmartBot-Pro/
+│
+├── app.py
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   └── style.css
+│
+└── README.md
+---
+
+## 💬 Supported Commands
+
+* 👋 Hello / Hi / Hey
+* 😊 How are you
+* 🕒 Time
+* 📅 Date
+* 😂 Joke
+* 🤖 Name
+* ❓ Help
+* 👋 Bye
+
+---
+
+## 📸 User Interface
+
+The application includes:
+
+* Modern Glassmorphism chat window
+* Attractive full-screen background image
+* User and bot chat bubbles
+* Typing indicator animation
+* Responsive layout
+* Smooth message transitions
+
+---
+
+## 🎯 Learning Outcomes
+
+Through this project, I learned:
+
+* Flask routing and request handling
+* Backend and frontend integration
+* Returning JSON responses
+* Using the JavaScript Fetch API
+* Dynamic DOM manipulation
+* Responsive UI design with HTML and CSS
+* Building interactive web applications
+
+---
